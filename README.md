@@ -1,22 +1,14 @@
- ATM Anomaly Detection using Machine Learning
-
- 
+# ATM Anomaly Detection using Machine Learning
 
  	This project detects anomalous ATM transactions using machine learning techniques.
-
 The goal is to identify suspicious or fraudulent activities based on transaction patterns.
 
 
-You can download the dataset from Kaggle:
-
+## You can download the dataset from Kaggle:
 
 https://www.kaggle.com/datasets/mehantkammakomati/atm-anomaly-video-dataset-atmav
 
-
-
-&nbsp;After Downloading
-
-
+## After Downloading
 
 1\. Extract the dataset
 
@@ -28,7 +20,7 @@ https://www.kaggle.com/datasets/mehantkammakomati/atm-anomaly-video-dataset-atma
 
 
 
- Objectives
+## Objectives
 
 
 
@@ -37,10 +29,7 @@ https://www.kaggle.com/datasets/mehantkammakomati/atm-anomaly-video-dataset-atma
 \- Reduce false positives in fraud detection
 
 
-
- Technologies Used
-
-
+ ## Technologies Used
 
 \- Python
 
@@ -54,9 +43,7 @@ https://www.kaggle.com/datasets/mehantkammakomati/atm-anomaly-video-dataset-atma
 
 \- Matplotlib / Seaborn
 
-
-
- Installation \& Setup
+##  Installation \& Setup
 
 
 
@@ -100,7 +87,7 @@ https://www.kaggle.com/datasets/mehantkammakomati/atm-anomaly-video-dataset-atma
 
 
 
- Machine Learning Workflow
+##  Machine Learning Workflow
 
 
 
@@ -118,7 +105,7 @@ https://www.kaggle.com/datasets/mehantkammakomati/atm-anomaly-video-dataset-atma
 
 
 
- Output \& Results
+##  Output \& Results
 
 
 
