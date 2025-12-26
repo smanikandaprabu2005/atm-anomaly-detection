@@ -1,14 +1,34 @@
-&nbsp;ATM Anomaly Detection using Machine Learning
+ ATM Anomaly Detection using Machine Learning
 
-&nbsp;		
+ 
 
-&nbsp;	This project detects anomalous ATM transactions using machine learning techniques.
+ 	This project detects anomalous ATM transactions using machine learning techniques.
 
 The goal is to identify suspicious or fraudulent activities based on transaction patterns.
 
 
+You can download the dataset from Kaggle:
 
-&nbsp;Objectives
+
+https://www.kaggle.com/datasets/mehantkammakomati/atm-anomaly-video-dataset-atmav
+
+
+
+&nbsp;After Downloading
+
+
+
+1\. Extract the dataset
+
+2\. Place it inside the project folder as:
+
+&nbsp;  ATMA-V-Dataset/
+
+3\. Ensure the folder structure matches the notebook paths
+
+
+
+ Objectives
 
 
 
@@ -18,7 +38,7 @@ The goal is to identify suspicious or fraudulent activities based on transaction
 
 
 
-&nbsp;Technologies Used
+ Technologies Used
 
 
 
@@ -36,51 +56,51 @@ The goal is to identify suspicious or fraudulent activities based on transaction
 
 
 
-&nbsp;Installation \& Setup
+ Installation \& Setup
 
 
 
 1\. Clone the repository
 
-&nbsp;  git clone https://github.com/your-username/atm-anomaly-ml.git
+   git clone https://github.com/smanikandaprabu2005/atm-anomaly-detection.git
 
 
 
 2\. Navigate to the project folder
 
-&nbsp;  cd atm-anomaly-ml
+   cd atm-anomaly-ml
 
 
 
 3\. Install required libraries
 
-&nbsp;  pip install -r requirements.txt
+   pip install -r requirements.txt
 
 
 
-&nbsp;How to Run the Project
+ How to Run the Project
 
 
 
 1\. Open Jupyter Notebook
 
-&nbsp;  jupyter notebook
+   jupyter notebook
 
 
 
 2\. Open the file
 
-&nbsp;  atm\_anomaly\_detection.ipynb
+   atm\_anomaly\_detection.ipynb
 
 
 
 3\. Run all cells sequentially
 
-&nbsp;  Kernel → Restart \& Run All
+   Kernel → Restart \& Run All
 
 
 
-&nbsp;Machine Learning Workflow
+ Machine Learning Workflow
 
 
 
@@ -98,7 +118,7 @@ The goal is to identify suspicious or fraudulent activities based on transaction
 
 
 
-&nbsp;Output \& Results
+ Output \& Results
 
 
 
@@ -107,8 +127,4 @@ The goal is to identify suspicious or fraudulent activities based on transaction
 \- Visualizations show normal vs abnormal patterns
 
 \- Evaluation metrics such as accuracy and precision are displayed
-
-
-
-
 
